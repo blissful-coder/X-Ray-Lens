@@ -1,0 +1,46 @@
+/* X-Ray Lens Extension Styles */
+
+/* Ensure our elements have consistent styling across different websites */
+#xray-lens-extension {
+  box-sizing: border-box !important;
+  font-family: Arial, sans-serif !important;
+}
+
+#xray-info-extension {
+  box-sizing: border-box !important;
+  font-family: Arial, sans-serif !important;
+  line-height: 1.5 !important;
+}
+
+#xray-toggle-extension {
+  box-sizing: border-box !important;
+  font-family: Arial, sans-serif !important;
+  line-height: 1.5 !important;
+}
+
+#xray-toggle-extension:hover {
+  background-color: #c0392b !important;
+}
+
+/* Ensure the toggle button doesn't get affected by page styles */
+#xray-toggle-extension:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.5) !important;
+}
+
+/* Add a subtle animation to the lens */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(231, 76, 60, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(231, 76, 60, 0);
+  }
+}
+
+#xray-lens-extension {
+  animation: pulse 2s infinite;
+}

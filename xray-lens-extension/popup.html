@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Ray Lens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 300px;
+            padding: 15px;
+            margin: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        
+        h1 {
+            font-size: 18px;
+            margin: 0 0 15px;
+            color: #2c3e50;
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        button {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #c0392b;
+        }
+        
+        button:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.5);
+        }
+        
+        .status {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+        
+        .instructions {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #ecf0f1;
+            border-radius: 4px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        
+        .instructions h2 {
+            font-size: 14px;
+            margin: 0 0 8px;
+            color: #2c3e50;
+        }
+        
+        .instructions ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #95a5a6;
+        }
+    </style>
+</head>
+<body>
+    <h1>X-Ray Lens</h1>
+    
+    <div class="controls">
+        <button id="toggleButton">Enable X-Ray Lens</button>
+    </div>
+    
+    <div class="status" id="status">
+        Status: Inactive
+    </div>
+    
+    <div class="instructions">
+        <h2>How to use:</h2>
+        <ul>
+            <li>Click the button above to enable the X-Ray lens</li>
+            <li>Move your mouse over elements to inspect them</li>
+            <li>The lens will show element details (tag, ID, classes, styles)</li>
+            <li>Click the button again to disable the lens</li>
+            <li>You can also use Alt+X as a keyboard shortcut</li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        X-Ray Lens v1.0
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)file:///Users/I323878/Documents/Coding/kaleidoscope/create-icons.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Ray Lens Icon Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        
+        .instructions {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .icon-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .icon-wrapper {
+            text-align: center;
+        }
+        
+        .icon-wrapper p {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+        
+        .icon {
+            border: 1px solid #ddd;
+            padding: 10px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>X-Ray Lens Icon Generator</h1>
+    
+    <div class="instructions">
+        <h2>Instructions:</h2>
+        <ol>
+            <li>Below are SVG icons in the sizes needed for the Chrome extension (16x16, 48x48, and 128x128).</li>
+            <li>Right-click on each icon and select "Save image as..." to save it to your computer.</li>
+            <li>Create a folder named "icons" in your extension directory.</li>
+            <li>Save the icons as "icon16.png", "icon48.png", and "icon128.png" in the icons folder.</li>
+        </ol>
+    </div>
+    
+    <div class="icon-container">
+        <div class="icon-wrapper">
+            <p>16x16</p>
+            <div class="icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="8" cy="8" r="7" fill="#e74c3c" fill-opacity="0.2" stroke="#e74c3c" stroke-width="1"></circle>
+                    <circle cx="8" cy="8" r="3" fill="#e74c3c" fill-opacity="0.6"></circle>
+                    <path d="M3 8 L13 8" stroke="#e74c3c" stroke-width="1"></path>
+                    <path d="M8 3 L8 13" stroke="#e74c3c" stroke-width="1"></path>
+                </svg>
+            </div>
+            <p>Save as: icon16.png</p>
+        </div>
+        
+        <div class="icon-wrapper">
+            <p>48x48</p>
+            <div class="icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="24" cy="24" r="21" fill="#e74c3c" fill-opacity="0.2" stroke="#e74c3c" stroke-width="2"></circle>
+                    <circle cx="24" cy="24" r="9" fill="#e74c3c" fill-opacity="0.6"></circle>
+                    <path d="M9 24 L39 24" stroke="#e74c3c" stroke-width="2"></path>
+                    <path d="M24 9 L24 39" stroke="#e74c3c" stroke-width="2"></path>
+                    <rect x="12" y="12" width="24" height="24" fill="none" stroke="#e74c3c" stroke-width="1" stroke-dasharray="2,2"></rect>
+                </svg>
+            </div>
+            <p>Save as: icon48.png</p>
+        </div>
+        
+        <div class="icon-wrapper">
+            <p>128x128</p>
+            <div class="icon">
+                <svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="64" cy="64" r="56" fill="#e74c3c" fill-opacity="0.2" stroke="#e74c3c" stroke-width="4"></circle>
+                    <circle cx="64" cy="64" r="24" fill="#e74c3c" fill-opacity="0.6"></circle>
+                    <path d="M24 64 L104 64" stroke="#e74c3c" stroke-width="4"></path>
+                    <path d="M64 24 L64 104" stroke="#e74c3c" stroke-width="4"></path>
+                    <rect x="32" y="32" width="64" height="64" fill="none" stroke="#e74c3c" stroke-width="2" stroke-dasharray="4,4"></rect>
+                    <text x="64" y="68" font-family="Arial" font-size="12" text-anchor="middle" fill="#fff">X-RAY</text>
+                </svg>
+            </div>
+            <p>Save as: icon128.png</p>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <h3>Alternative Method:</h3>
+        <p>If you prefer, you can also use an online tool to convert these SVGs to PNG:</p>
+        <ol>
+            <li>Take screenshots of each icon</li>
+            <li>Use an online SVG to PNG converter</li>
+            <li>Save the resulting PNGs to the icons folder</li>
+        </ol>
+    </div>
+
+
+</body></html>
